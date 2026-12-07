@@ -1,0 +1,9 @@
+CARA PAKAI (NetBeans)
+1. Nyalakan MySQL (Laragon/XAMPP), buka phpMyAdmin > Import > pilih sql/parawisata.sql
+2. NetBeans: File > Open Project > pilih folder "parawisata"
+3. Jar MySQL sudah ada di folder lib/ (path relatif, tidak perlu diatur ulang)
+4. Klik kanan project > Run (main class: parawisata.Parawisata)
+
+Database : parawisata   | Tabel: wisata
+Kolom    : KodeWisata, NamaWisata, lokasi, harga, tahun
+User/pass: root / (kosong), port 3306 (ubah di src/crud/crud.java jika beda)
